@@ -393,7 +393,6 @@ section{margin:0px;}
     .intro{color:black;}
     .skills a{color: black;}
     .pluslist{color:black;}
-    .minuslist{color:black;}
     .nameCircle {filter:invert(1);}
     .menu{filter:invert(1);}
     .plus{filter:invert(1);}
@@ -450,6 +449,89 @@ body{margin:0;}
     font-size: 28px;
     font-weight:300;
 }
+
+
+
+.scrolling-banner {
+    width: 100%;
+	overflow: hidden;
+ 	background: #62072E;
+	color: #000000;
+	padding: 5px 0;
+}
+
+.scrolling-banner-track {
+ 	display: flex;
+	width: max-content;
+	animation: marquee 20s linear infinite;
+	will-change: transform;
+}
+
+.scrolling-banner-group {
+ 	display: flex;
+	flex-shrink: 0;
+ 	width: max-content;
+}
+
+.scrolling-banner-group span {
+ 	display: block;
+	flex-shrink: 0;
+	white-space: nowrap;
+	padding-right: 60px;
+	font-family: "Courier New", Courier, monospace !important;
+	font-size: 16px;
+	font-weight: 600;
+	letter-spacing: 2px;
+ 	color: #000000;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrolling-banner-track {
+    animation: none;
+  }
+}
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrolling-banner-track {
+    animation: none;
+  }
+}
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrolling-banner-track {
+    animation: none;
+  }
+}
+
 
 .nameCircle{
     position:fixed;
